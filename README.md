@@ -74,7 +74,7 @@ Note: The dataset is NOT required at runtime because the trained model pipeline 
 
 Clone the repository:
 
-git clone https://github.com/your-username/credit-card-loan-approval-ml.git
+git clone https://github.com/alok-kumar0421/Credit-Card-Loan-Approval-System.git
 cd credit-card-loan-approval-ml
 
 Install dependencies:
