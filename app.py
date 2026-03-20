@@ -104,5 +104,6 @@ if st.button("🚀 Check Loan Eligibility"):
 
     if prediction[0] == 1:
         st.success(f"✅ LOAN APPROVED\n\nApproval Probability: {round(probability*100,2)}%")
+        st.balloons()
     else:
         st.error(f"❌ LOAN REJECTED\n\nRejection Probability: {round((1-probability)*100,2)}%")
