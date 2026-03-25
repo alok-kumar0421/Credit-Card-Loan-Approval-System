@@ -5,10 +5,8 @@ from streamlit_option_menu import option_menu
 
 st.set_page_config(page_title="CreditWise", layout="wide")
 
-# Load pipeline model
 model = joblib.load("model.pkl")
 
-# Sidebar
 with st.sidebar:
     selected = option_menu(
         menu_title="CreditWise",
@@ -46,7 +44,6 @@ Employer_Category = st.selectbox("Employer Category", ["Government","MNC","Priva
 
 if st.button("🚀 Check Loan Eligibility"):
 
-    # Encoding
     Employment_Status_Salaried = 1 if Employment_Status=="Salaried" else 0
     Employment_Status_Self = 1 if Employment_Status=="Self-employed" else 0
     Employment_Status_Unemp = 1 if Employment_Status=="Unemployed" else 0
